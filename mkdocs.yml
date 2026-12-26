@@ -1,0 +1,55 @@
+site_name: QGIS Spatial Lab — 초보자를 위한 공간정보 실습
+site_url: https://nabilera1.github.io/qgis-spatial-lab/
+site_description: 고등학생과 대학생을 위한 최신 QGIS 3.40 LTR 기반 공간정보·공공데이터·PyQGIS 실습 교재
+repo_url: https://github.com/nabilera1/qgis-spatial-lab
+repo_name: nabilera1/qgis-spatial-lab
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: 다크 모드로 전환
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: 라이트 모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - 홈 (과정 안내): index.md
+  - 1차시. GIS 이해와 QGIS 시작: ch01_intro_qgis.md
+  - 2차시. 좌표계(CRS)와 배경지도: ch02_crs_basemap.md
+  - 3차시. 공공데이터(CSV) 지도화: ch03_public_data_csv.md
+  - 4차시. 지도 시각화(심볼로지): ch04_symbology_labeling.md
+  - 5차시. 벡터 공간분석 기초: ch05_vector_analysis.md
+  - 6차시. 래스터와 지형(DEM) 분석: ch06_raster_dem.md
+  - 7차시. 인쇄 조판과 웹지도 배포: ch07_layout_webmap.md
+  - 8차시. 미니 프로젝트 & PyQGIS: ch08_project_pyqgis.md
+  - 운영 가이드 (위키독스 연동): wikidocs_guide.md
